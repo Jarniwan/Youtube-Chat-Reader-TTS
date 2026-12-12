@@ -10,3 +10,4 @@ to install:
 
 to run it just paste your live stream link.
 the software accept any youtube link so no need to pop up chat to manually grab the chat link.
+by default you are running V2 version.
