@@ -1,6 +1,8 @@
 this is a TTS chat reader for YT livestream. 
 made solely by ChatGPT to avoid crashes.
 
+![Alt text](https://github.com/Jarniwan/Youtube-Chat-Reader-TTS/blob/main/Capture.PNG)
+
 to install:
 - install python (i used Python 3.13.11)
 - double click INSTALL.BAT to install modules.
