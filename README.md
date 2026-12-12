@@ -2,7 +2,7 @@ this is a TTS chat reader for YT livestream.
 made solely by ChatGPT to avoid crashes.
 
 to install:
-- install python
+- install python (i used Python 3.13.11)
 - double click INSTALL.BAT to install modules.
 - double click START.BAT to run the app.
 
